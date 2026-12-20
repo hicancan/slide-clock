@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">SlideClock</title>
+  <rect x="10" y="10" width="492" height="492" rx="112" fill="#215D65"/>
+  <path fill="#FAF0D9" fill-rule="evenodd" d="M133 126H379V165L288 256 379 347V386H133V347L224 256 133 165ZM188 158L256 226 324 158Z"/>
+  <path fill="#F9B76B" d="M175 354L256 273 337 354Z"/>
+</svg>

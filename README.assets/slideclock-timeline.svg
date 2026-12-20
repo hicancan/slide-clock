@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 540" width="1440" height="540" role="img" aria-labelledby="title desc">
+  <title id="title">Three reminder tracks on a single countdown</title>
+  <desc id="desc">The illustrated reminder editor shows separate colour, motion and sound tracks on a three-minute countdown. An amber colour starts with 30 seconds left; the adjacent inspector sets gentle motion and a sound.</desc>
+  <defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F3F6F3"/><stop offset="100%" stop-color="#DDE9E5"/></linearGradient></defs>
+  <rect width="1440" height="540" rx="26" fill="url(#g)"/>
+  <rect x="42" y="35" width="1356" height="462" rx="20" fill="#FBFDFC" stroke="#BCCEC8"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="72" y="81" font-size="24" font-weight="700" fill="#193A36">Reminder timeline</text>
+    <rect x="1254" y="55" width="112" height="36" rx="8" fill="#E5EFEB"/><text x="1310" y="78" text-anchor="middle" font-size="14" font-weight="650" fill="#23534C">Preview</text>
+    <path d="M42 108h1356M1013 108v389" stroke="#D7E3DE"/>
+    <text x="72" y="155" font-size="16" font-weight="600" fill="#254640">3-minute countdown</text>
+    <g fill="#5A726B" font-size="13" text-anchor="middle">
+      <text x="193" y="198">3:00</text><text x="322" y="198">2:30</text><text x="451" y="198">2:00</text><text x="580" y="198">1:30</text><text x="709" y="198">1:00</text><text x="838" y="198">0:30</text><text x="967" y="198">0:00</text>
+    </g>
+    <path d="M193 215h774" stroke="#95ACA5"/>
+    <path d="M193 210v11m129-11v11m129-11v11m129-11v11m129-11v11m129-11v11m129-11v11" stroke="#95ACA5"/>
+    <g fill="#F0F4F2"><rect x="188" y="263" width="784" height="32" rx="6"/><rect x="188" y="324" width="784" height="32" rx="6"/><rect x="188" y="385" width="784" height="32" rx="6"/></g>
+    <g font-size="15" fill="#365B53" font-weight="650"><text x="73" y="284">Colour</text><text x="73" y="345">Motion</text><text x="73" y="406">Sound</text></g>
+    <path d="M193 235V419 M967 235V419" stroke="#96ADA6" stroke-dasharray="4 5"/><path d="M838 214v205" stroke="#AF7335" stroke-width="2"/>
+    <circle cx="193" cy="233" r="5" fill="#549983"/><circle cx="838" cy="233" r="6" fill="#AE7135"/><circle cx="967" cy="233" r="5" fill="#CD7768"/>
+    <rect x="838" y="270" width="129" height="18" rx="4" fill="#E9B675"/>
+    <rect x="838" y="332" width="9" height="16" rx="3" fill="#B987BC"/>
+    <path d="M193 390v21m645-21v21m129-21v21" stroke="#477D73" stroke-width="3" stroke-linecap="round"/>
+    <text x="72" y="461" font-size="14" fill="#45625B">Undo</text><text x="149" y="461" font-size="14" fill="#2C7164" font-weight="650">+ Add reminder</text>
+    <g transform="translate(1044 145)">
+      <text y="9" font-size="23" font-weight="700" fill="#193A36">Early reminder</text>
+      <text y="40" font-size="15" fill="#4D6A62">30 seconds left</text>
+      <path d="M0 60h316M0 116h316M0 171h316M0 227h316" stroke="#DFE8E4"/>
+      <circle cx="8" cy="90" r="6" fill="#D99D55"/><text x="22" y="94" font-size="15" fill="#254640">Amber</text><text x="316" y="94" text-anchor="end" font-size="13" fill="#53716A">Until zero</text>
+      <circle cx="8" cy="145" r="6" fill="#B987BC"/><text x="22" y="149" font-size="15" fill="#254640">Pulse twice</text><text x="316" y="149" text-anchor="end" font-size="13" fill="#53716A">2 seconds</text>
+      <circle cx="8" cy="201" r="6" fill="#6CA091"/><text x="22" y="205" font-size="15" fill="#254640">Chime</text><text x="316" y="205" text-anchor="end" font-size="13" fill="#53716A">Play once</text>
+    </g>
+    <text x="43" y="522" font-size="12" letter-spacing="2" fill="#45605C">ILLUSTRATIVE DEMO</text>
+  </g>
+</svg>

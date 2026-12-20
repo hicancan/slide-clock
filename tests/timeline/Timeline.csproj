@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../app/ReminderTimeline.cs" Link="ReminderTimeline.cs" />
+    <Compile Include="../../app/Preferences.cs" Link="Preferences.cs" />
+    <Compile Include="../../app/SessionClock.cs" Link="SessionClock.cs" />
+  </ItemGroup>
+</Project>

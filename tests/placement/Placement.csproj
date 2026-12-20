@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../app/HudTargets.cs" Link="HudTargets.cs" />
+    <Compile Include="../../app/NativeDisplays.cs" Link="NativeDisplays.cs" />
+    <Compile Include="../../app/DisplayIdentity.cs" Link="DisplayIdentity.cs" />
+    <Compile Include="../../app/DisplayNames.cs" Link="DisplayNames.cs" />
+    <Compile Include="../../app/SessionClock.cs" Link="SessionClock.cs" />
+    <Compile Include="../../app/SandGeometry.cs" Link="SandGeometry.cs" />
+    <Compile Include="../../app/ReminderTone.cs" Link="ReminderTone.cs" />
+    <Compile Include="../../app/ReminderTimeline.cs" Link="ReminderTimeline.cs" />
+    <Compile Include="../../app/CueAudio.cs" Link="CueAudio.cs" />
+  </ItemGroup>
+</Project>
