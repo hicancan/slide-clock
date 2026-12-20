@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="SlideClock 是 Windows 放映计时助手。现场电脑统一计时，选手照常放映，无需安装。">
-  <meta name="theme-color" content="#f5f7f3">
-  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121416" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
   <meta name="referrer" content="no-referrer">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
@@ -16,92 +17,62 @@
   <link rel="canonical" href="https://slideclock.hicancan.top/">
   <link rel="icon" type="image/svg+xml" href="./assets/clock-mark.svg">
   <link rel="stylesheet" href="./assets/site.css">
+  <link rel="stylesheet" href="./assets/linen/style.css">
   <title>SlideClock · 放映计时助手</title>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">跳到主要内容</a>
-  <header class="masthead">
-    <div class="shell masthead-inner">
-      <a class="wordmark" href="./" aria-label="SlideClock 首页">
-        <img src="./assets/clock-mark.svg" width="30" height="30" alt="">
-        <span>SlideClock</span>
-      </a>
-      <nav aria-label="页面导航">
-        <a href="#setup">怎么用</a>
-        <a href="https://github.com/hicancan/slide-clock" rel="noreferrer">GitHub</a>
-      </nav>
+  <a class="skip-link linen-button" data-variant="primary" href="#main-content">跳到主要内容</a>
+  <main class="linen-page download-page" data-width="reading" id="main-content" tabindex="-1">
+    <div class="identity">
+      <img width="48" height="48" alt="" src="./assets/clock-mark.svg">
+      <header class="linen-heading">
+        <div>
+          <h1>SlideClock</h1>
+          <div class="linen-subtitle">放映计时助手</div>
+        </div>
+      </header>
     </div>
-  </header>
+    <p class="participant">选手照常放映，无需安装。</p>
 
-  <main id="main-content" tabindex="-1">
-    <section class="shell hero" aria-labelledby="hero-title">
-      <div class="intro">
-        <p class="eyebrow">Windows 放映计时助手</p>
-        <h1 id="hero-title">专心放映，<br>不用盯表。</h1>
-        <p class="participant">选手照常放映，不用安装。</p>
-        <p class="description">组织者只在现场电脑运行一份，放映时统一显示倒计时。</p>
-        <div class="hero-action">
-          <a class="button" href="https://github.com/hicancan/slide-clock/releases/download/v0.1.0/SlideClock.exe" rel="noreferrer">
-            组织者下载
-          </a>
-          <span>Windows x64 · v0.1.0 · 约&nbsp;207&nbsp;MB</span>
-        </div>
+    <div class="linen-row-group download" aria-label="组织者下载">
+      <div class="linen-row download-row">
+        <svg class="linen-icon platform" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="4.5" width="18" height="12" rx="1.4"/><path d="M12 16.5V20m-3.5 0h7"/>
+        </svg>
+        <span class="linen-summary">
+          <span>Windows x64</span>
+          <small>v0.1.0 · 单文件 EXE · 约&nbsp;207&nbsp;MB</small>
+        </span>
+        <a class="linen-button download-button" data-variant="primary" href="https://github.com/hicancan/slide-clock/releases/download/v0.1.0/SlideClock.exe" rel="noreferrer">组织者下载</a>
       </div>
+    </div>
 
-      <figure class="demo" aria-labelledby="demo-caption">
-        <div class="demo-chrome" aria-hidden="true">
-          <div class="screen-line"><span class="screen-glyph"></span> 放映画面</div>
-          <span class="screen-mode">SlideClock</span>
-        </div>
-        <div class="slide" aria-hidden="true">
-          <div class="slide-copy">
-            <span>放映示例</span>
-            <strong>一场有节奏的演讲</strong>
-          </div>
-          <svg class="contours" viewBox="0 0 760 250" preserveAspectRatio="xMidYMax slice" fill="none" aria-hidden="true">
-            <path d="M-25 189C91 137 170 201 280 153S458 13 580 57 735 82 808 29"/>
-            <path d="M-21 236C97 173 176 231 294 180S463 49 577 91 721 110 800 53"/>
-            <path d="M-21 282C101 209 184 263 308 208S461 85 575 123 722 139 804 78"/>
-            <path d="M-20 320C103 253 192 299 323 239S464 125 578 157 728 171 807 106"/>
+    <section class="how" aria-labelledby="how-title">
+      <div class="instructions">
+        <header class="linen-heading"><div><h2 id="how-title">现场怎么用</h2></div></header>
+        <p>只需在现场电脑运行一份。桌面版 PowerPoint 放映时自动计时，其他应用可手动开始。</p>
+        <p>默认 3 分钟，剩 30 秒提醒。归零可退出本次放映，或继续放映。</p>
+      </div>
+      <figure class="time-study">
+        <div class="time-face" aria-hidden="true">
+          <svg width="26" height="37" viewBox="10 12 30 52" fill="none">
+            <!-- Opening frame, traced from the public CountdownHud geometry. -->
+            <path d="M12 16H38M12 60H38M12 16L23 37L12 60M38 16L27 37L38 60" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round"/>
+            <path d="M14.28 18H35.72L25.89 36.7H24.11Z" fill="currentColor" opacity=".37"/>
           </svg>
-          <div class="overlay">
-            <svg width="33" height="40" viewBox="0 0 32 40" fill="none" aria-hidden="true">
-              <path d="M5.5 4.5h21m-21 31h21m-19-30c0 6.6 2.4 9.4 8.5 14.5-6.1 5.1-8.5 7.9-8.5 14.5m17-29c0 6.6-2.4 9.4-8.5 14.5 6.1 5.1 8.5 7.9 8.5 14.5" stroke="#cbebdc" stroke-width="1.6" stroke-linecap="round"/>
-              <path d="M10.5 32.2 16 26l5.5 6.2z" fill="#efb972"/>
-            </svg>
-            <div>
-              <span>剩余时间</span>
-              <strong>03:00</strong>
-            </div>
-          </div>
+          <span>03:00</span>
         </div>
-        <figcaption id="demo-caption">放映示意。倒计时悬浮显示，不影响翻页。</figcaption>
+        <figcaption>计时示意</figcaption>
       </figure>
     </section>
 
-    <section class="setup" id="setup" aria-labelledby="setup-title">
-      <div class="shell setup-inner">
-        <div class="setup-head">
-          <p class="eyebrow">给现场组织者</p>
-          <h2 id="setup-title">只准备这一台。</h2>
-          <p>单文件运行，不用安装。无需给每位放映者逐个设置。</p>
-        </div>
-        <ol class="steps">
-          <li><h3>打开计时助手</h3><p>双击下载的 <code>SlideClock.exe</code>。单击系统托盘图标，可打开设置。</p></li>
-          <li><h3>像平时一样放映</h3><p>打开桌面版 PowerPoint，看到「监听就绪」后开始放映，计时自动启动。PDF、网页或其他演示软件可手动开始计时。</p></li>
-          <li><h3>按需要调整</h3><p>默认计时 3 分钟、剩 30 秒提醒。归零可选择退出本次 PowerPoint 放映，或继续播放；不会关闭文稿。</p></li>
-        </ol>
-      </div>
-    </section>
+    <footer class="footer">
+      <nav aria-label="发布和源码">
+        <a class="linen-button" data-variant="quiet" href="https://github.com/hicancan/slide-clock/releases/tag/v0.1.0" rel="noreferrer">发行说明</a>
+        <a class="linen-button" data-variant="quiet" href="https://github.com/hicancan/slide-clock/releases/download/v0.1.0/SHA256SUMS.txt" rel="noreferrer">SHA-256 校验</a>
+        <a class="linen-button" data-variant="quiet" href="https://github.com/hicancan/slide-clock" rel="noreferrer">源码</a>
+      </nav>
+    </footer>
   </main>
-
-  <footer class="shell footer">
-    <div class="footer-brand">SlideClock <span>v0.1.0</span></div>
-    <nav aria-label="发布相关链接">
-      <a href="https://github.com/hicancan/slide-clock/releases/tag/v0.1.0" rel="noreferrer">发行说明</a>
-      <a href="https://github.com/hicancan/slide-clock/releases/download/v0.1.0/SHA256SUMS.txt" rel="noreferrer">SHA-256 校验</a>
-      <a href="https://github.com/hicancan/slide-clock" rel="noreferrer">查看源码</a>
-    </nav>
-  </footer>
 </body>
 </html>
